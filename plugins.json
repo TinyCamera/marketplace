@@ -1,0 +1,24 @@
+{
+  "name": "TinyCamera Marketplace",
+  "description": "Claude Code plugins by TinyCamera",
+  "plugins": [
+    {
+      "name": "claw-factory",
+      "description": "Scaffold autonomous coding constructs — OpenClaw-style agents that build their own context, run on a schedule, and work across repos",
+      "repo": "TinyCamera/claw-factory",
+      "install": "claude plugin add TinyCamera/claw-factory"
+    },
+    {
+      "name": "mtg-deckbuilder",
+      "description": "MTG Commander/EDH deck building toolkit — build, price, and manage Commander decks with bracket compliance",
+      "repo": "TinyCamera/mtg-deckbuilder",
+      "install": "claude plugin add TinyCamera/mtg-deckbuilder"
+    },
+    {
+      "name": "iterm2-controller",
+      "description": "Gives Claude Code control over iTerm2 terminals via AppleScript",
+      "repo": "TinyCamera/iterm2-controller",
+      "install": "claude plugin add TinyCamera/iterm2-controller"
+    }
+  ]
+}
